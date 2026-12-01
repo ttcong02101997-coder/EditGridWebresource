@@ -1,0 +1,331 @@
+body {
+    background-color: #f8f9fa;
+    padding-bottom: 80px;
+    font-size: 14px;
+}
+
+.parent-group {
+    background: #fff;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.hover-bg:hover {
+    background-color: #f1f3f5 !important;
+    cursor: pointer;
+}
+
+.border-left-indicator {
+    border-left: 4px solid #0d6efd !important;
+}
+
+.chevron-icon {
+    transition: transform 0.3s ease;
+    display: inline-block;
+    color: #adb5bd;
+}
+
+.collapsed .chevron-icon {
+    transform: rotate(0deg);
+}
+
+.chevron-icon.rotate {
+    transform: rotate(90deg);
+}
+
+.form-control-sm {
+    border-radius: 4px;
+    border: 1px solid #ced4da;
+}
+
+.header-label {
+    letter-spacing: 0.5px;
+    font-weight: 600 !important;
+}
+
+.header-label1 {
+    letter-spacing: 0.5px;
+    font-weight: 600 !important;
+    padding: 10px 5px;
+}
+
+.over-header-fixed {
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+    background: white;
+    height: 45px;
+    z-index: 10;
+}
+
+.label-grid {
+    font-weight: 600;
+    text-transform: uppercase;
+    line-height: 20px;
+    letter-spacing: 0.5px;
+    margin-left: 15px;
+}
+
+.flex-center-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.button-grid {
+    padding: 8px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin: 0 3px;
+}
+
+.button-grid:hover {
+    background-color: #f1f3f5;
+}
+
+.mgl5 {
+    margin-left: 5px;
+}
+
+.mgr5 {
+    margin-right: 5px;
+}
+
+.d365-header-cell {
+    position: relative;
+    display: flex;
+    align-items: center;
+    cursor: grab;
+    user-select: none;
+}
+
+.d365-header-title {
+    flex: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.d365-sort-icon {
+    width: 12px;
+    font-size: 9px;
+    color: #0f6cbd;
+    text-align: center;
+}
+
+.d365-filter-icon {
+    width: 18px;
+    height: 18px;
+    margin-left: 3px;
+    border-radius: 3px;
+    color: #605e5c;
+    text-align: center;
+    line-height: 18px;
+    cursor: pointer;
+}
+
+.d365-filter-icon:hover,
+.d365-filter-icon.active {
+    background: #edebe9;
+    color: #0f6cbd;
+}
+
+.d365-resize-handle {
+    position: absolute;
+    top: 0;
+    right: -4px;
+    width: 8px;
+    height: 100%;
+    cursor: col-resize;
+}
+
+.d365-header-cell.resizing {
+    border-color: #0f6cbd !important;
+}
+
+.d365-filter-popup {
+    position: fixed;
+    z-index: 100000;
+    width: 270px;
+    box-sizing: border-box;
+    padding: 16px;
+    background: #fff;
+    border: 1px solid #e1dfdd;
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18), 0 2px 6px rgba(0, 0, 0, 0.08);
+    color: #242424;
+    animation: d365-filter-appear 120ms ease-out;
+}
+
+.d365-filter-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    margin-bottom: 12px;
+}
+
+.d365-filter-title {
+    overflow: hidden;
+    font-size: 14px;
+    font-weight: 600;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.d365-filter-mode {
+    color: #605e5c;
+    font-size: 12px;
+}
+
+.d365-filter-control > div {
+    width: 100% !important;
+}
+
+.d365-filter-control input:not([type="checkbox"]),
+.d365-filter-control select,
+.d365-filter-control textarea {
+    width: 100% !important;
+    box-sizing: border-box;
+    border: 1px solid #8a8886 !important;
+    border-radius: 4px !important;
+    background-color: #fff;
+    font-size: 13px !important;
+}
+
+.d365-filter-control input:not([type="checkbox"]),
+.d365-filter-control select {
+    min-height: 36px !important;
+    padding: 6px 10px !important;
+}
+
+.d365-filter-control textarea {
+    min-height: 72px;
+    padding: 8px 10px !important;
+}
+
+.d365-filter-control input:focus,
+.d365-filter-control select:focus,
+.d365-filter-control textarea:focus {
+    border-color: #0f6cbd !important;
+    box-shadow: 0 0 0 1px #0f6cbd;
+    outline: none;
+}
+
+.d365-lookup-control {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.d365-lookup-current {
+    min-width: 0;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 6px 8px;
+    border: 1px solid #d1dfef;
+    border-radius: 4px;
+    background: #f3f8fd;
+    color: #115ea3;
+}
+
+.d365-lookup-name {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.d365-lookup-open,
+.d365-lookup-clear {
+    min-height: 32px;
+    border: 1px solid #8a8886;
+    border-radius: 4px;
+    background: #fff;
+    color: #242424;
+    cursor: pointer;
+}
+
+.d365-lookup-open {
+    padding: 0 12px;
+}
+
+.d365-lookup-clear {
+    width: 28px;
+    min-width: 28px;
+    font-size: 18px;
+    line-height: 1;
+}
+
+.d365-lookup-open:hover,
+.d365-lookup-clear:hover {
+    border-color: #0f6cbd;
+    background: #f5f9fd;
+}
+
+.d365-filter-input {
+    width: 100%;
+    height: 36px;
+    box-sizing: border-box;
+    border: 1px solid #8a8886;
+    border-radius: 4px;
+    padding: 6px 10px;
+    outline: none;
+    font-size: 13px;
+    transition: border-color 120ms ease, box-shadow 120ms ease;
+}
+
+.d365-filter-input:focus {
+    border-color: #0f6cbd;
+    box-shadow: 0 0 0 1px #0f6cbd;
+}
+
+.d365-filter-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+.d365-filter-actions button {
+    min-width: 76px;
+    height: 32px;
+    padding: 0 12px;
+    border: 1px solid #8a8886;
+    border-radius: 4px;
+    background: #fff;
+    color: #242424;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 120ms ease, border-color 120ms ease;
+}
+
+.d365-filter-actions button:hover {
+    background: #f5f5f5;
+    border-color: #605e5c;
+}
+
+.d365-filter-actions .d365-filter-apply {
+    border-color: #0f6cbd;
+    background: #0f6cbd;
+    color: #fff;
+}
+
+.d365-filter-actions .d365-filter-apply:hover {
+    border-color: #115ea3;
+    background: #115ea3;
+}
+
+@keyframes d365-filter-appear {
+    from {
+        opacity: 0;
+        transform: translateY(-4px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}

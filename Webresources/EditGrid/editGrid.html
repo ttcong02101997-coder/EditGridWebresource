@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Grid</title>
+    <link href="./bootstrap.min.css" rel="stylesheet">
+    <link href="./bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./editGrid.css">
+</head>
+
+<body>
+    <div data-grid="mainGridContainer">
+        <div class="over-header-fixed">
+            <div class="label-grid" id="label-grid"></div>
+            <div class="flex-center-center" id="command-button-grid">
+                <div id="button-grid-new" class="flex-center-center button-grid" style="padding: 0px 10px 0 5px;">
+                    <span style="font-size: 24px;padding-bottom: 1px;">
+                        <i class="bi bi-plus"></i>
+                    </span>
+                    <div class="mgl5">New</div>
+                </div>
+                <div id="button-grid-save" class="flex-center-center button-grid">
+                    <span class="mgr5">
+                        <i class="bi bi-floppy"></i>
+                    </span>
+                    <div class="mgl5">Save</div>
+                </div>
+                <div id="button-grid-delete" class="flex-center-center button-grid">
+                    <span class="mgr5">
+                        <i class="bi bi-trash"></i>
+                    </span>
+                    <div class="mgl5">Delete</div>
+                </div>
+                <div id="button-grid-deactivate" class="flex-center-center button-grid">
+                    <span>
+                        <i class="bi bi-slash-circle"></i>
+                    </span>
+                    <div class="mgl5">Deactivate</div>
+                </div>
+                <div id="button-grid-refresh" class="flex-center-center button-grid" style="padding: 6px 10px;">
+                    <span class="mgr5" style="font-size: 16px;">
+                        <i class="bi bi-arrow-clockwise"></i>
+                    </span>
+                    <div class="mgl5">Refresh</div>
+                </div>
+            </div>
+        </div>
+        <div class="shadow-sm rounded-3 overflow-hidden bg-white" style="padding-top: 46px;">
+            <div class="g-0 border-bottom border-top align-items-center bg-white text-dark" id="headerRow"
+                style="display: flex;justify-content: space-between;margin: 0 5px;">
+            </div>
+
+            <div id="mainContent">
+            </div>
+        </div>
+    </div>
+</body>
+
+<script src="./BiSDK.js"></script>
+<script src="./bootstrap.min.js"></script>
+<script src="./bootstrap.bundle.min.js"></script>
+<script src="./popper.min.js"></script>
+<script src="./editGrid.js"></script>
+
+</html>
